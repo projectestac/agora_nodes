@@ -28,3 +28,6 @@
 [submodule "wp-content/plugins/buddypress-docs"]
 	path = wp-content/plugins/buddypress-docs
 	url = https://github.com/projectestac/wordpress-buddypress-docs.git
+[submodule "wp-content/plugins/code-snippets"]
+	path = wp-content/plugins/code-snippets
+	url = https://github.com/projectestac/wordpress-code-snippets.git
