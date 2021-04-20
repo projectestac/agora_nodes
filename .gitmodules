@@ -31,3 +31,6 @@
 [submodule "wp-content/plugins/code-snippets"]
 	path = wp-content/plugins/code-snippets
 	url = https://github.com/projectestac/wordpress-code-snippets.git
+[submodule "wp-content/plugins/google-calendar-events"]
+	path = wp-content/plugins/google-calendar-events
+	url = https://github.com/projectestac/wordpress-gce.git
