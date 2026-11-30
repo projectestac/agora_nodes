@@ -676,7 +676,9 @@ add_action('astra_masthead_bottom', function () {
 
     if ($slider_enabled && is_front_page()) {
         include_once WPMU_PLUGIN_DIR . '/astra-nodes/includes/front_page_slider.php';
-        echo '<div id="astra-nodes-header-block">' . get_front_page_slider($astra_nodes_options) . '</div>';
+        // The markup must be parsed as blocks, because since Getwid 3 the styles and scripts of each block are only
+        // enqueued when the block is rendered.
+        echo '<div id="astra-nodes-header-block">' . do_blocks(get_front_page_slider($astra_nodes_options)) . '</div>';
     }
 
 });
