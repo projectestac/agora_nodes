@@ -1,0 +1,862 @@
+# Translation of Plugins - Slideshow - Development (trunk) in French (France)
+# This file is distributed under the same license as the Plugins - Slideshow - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-04-03 16:50:07+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/3.0.0-rc.2\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Slideshow - Development (trunk)\n"
+
+#: classes/SlideshowPluginGeneralSettings.php:85
+#: classes/SlideshowPluginGeneralSettings.php:86
+#: views/SlideshowPluginGeneralSettings/general-settings.php:16
+#, gp-priority: normal
+msgid "General Settings"
+msgstr "Réglages"
+
+#: classes/SlideshowPluginGeneralSettings.php:153
+#, gp-priority: normal
+msgid "New"
+msgstr "Nouveau"
+
+#: classes/SlideshowPluginGeneralSettings.php:154
+#, gp-priority: normal
+msgid "Are you sure you want to delete this custom style?"
+msgstr "Êtes-vous sûr de vouloir supprimer ce style personnalisé ?"
+
+#: classes/SlideshowPluginGeneralSettings.php:210
+#: classes/SlideshowPluginInstaller.php:803
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:8
+#, gp-priority: normal
+msgid "Light"
+msgstr "Clair"
+
+#: classes/SlideshowPluginGeneralSettings.php:211
+#: classes/SlideshowPluginInstaller.php:803
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:9
+#, gp-priority: normal
+msgid "Dark"
+msgstr "Sombre"
+
+#: classes/SlideshowPluginGeneralSettings.php:367
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:59
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:145
+#, gp-priority: normal
+msgid "Untitled"
+msgstr "Sans titre"
+
+#: classes/SlideshowPluginInstaller.php:800
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:405
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:83
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:112
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:49
+#, gp-priority: normal
+msgid "Yes"
+msgstr "Oui"
+
+#: classes/SlideshowPluginInstaller.php:801
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:406
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:84
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:113
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:50
+#, gp-priority: normal
+msgid "No"
+msgstr "Non"
+
+#: classes/SlideshowPluginInstaller.php:803
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:543
+#, gp-priority: normal
+msgid "The style used for this slideshow"
+msgstr "Le style utilisé pour ce diaporama"
+
+#: classes/SlideshowPluginInstaller.php:803
+#, gp-priority: normal
+msgid "Custom"
+msgstr "Personnalisé"
+
+#: classes/SlideshowPluginInstaller.php:804
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:128
+#, gp-priority: normal
+msgid "Custom style editor"
+msgstr "Editeur de style personnalisé"
+
+#: classes/SlideshowPluginInstaller.php:805
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:451
+#, gp-priority: normal
+msgid "Animation used for transition between slides"
+msgstr "Animation utilisée pour la transition entre diapos"
+
+#: classes/SlideshowPluginInstaller.php:805
+#, gp-priority: normal
+msgid "Slide"
+msgstr "Diapo"
+
+#: classes/SlideshowPluginInstaller.php:805
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Fade"
+msgstr "Fondu"
+
+#: classes/SlideshowPluginInstaller.php:805
+#: classes/SlideshowPluginInstaller.php:806
+#: classes/SlideshowPluginInstaller.php:807
+#: classes/SlideshowPluginInstaller.php:808
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:481
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:482
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:483
+#, gp-priority: normal
+msgid "Animation"
+msgstr "Animation"
+
+#: classes/SlideshowPluginInstaller.php:806
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:452
+#, gp-priority: normal
+msgid "Number of seconds the slide takes to slide in"
+msgstr "Nombres de secondes pour que la diapo défile"
+
+#: classes/SlideshowPluginInstaller.php:807
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:453
+#, gp-priority: normal
+msgid "Number of seconds the description takes to slide in"
+msgstr "Nombres de secondes pour que la description défile"
+
+#: classes/SlideshowPluginInstaller.php:808
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:454
+#, gp-priority: normal
+msgid "Seconds between changing slides"
+msgstr "Secondes entre le changement de diapos"
+
+#: classes/SlideshowPluginInstaller.php:809
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:455
+#, gp-priority: normal
+msgid "Number of slides to fit into one slide"
+msgstr "Nombre de diapositives à placer dans un diaporama"
+
+#: classes/SlideshowPluginInstaller.php:810
+#, gp-priority: normal
+msgid "Width of the slideshow, set to parent&#39;s width on 0"
+msgstr "Largeur du diaporama, s'adapte au parent lorsqu'égale à 0"
+
+#: classes/SlideshowPluginInstaller.php:811
+#, gp-priority: normal
+msgid "Height of the slideshow"
+msgstr "Hauteur du diaporama"
+
+#: classes/SlideshowPluginInstaller.php:812
+#, gp-priority: normal
+msgid "Height of the description boxes"
+msgstr "Hauteur de la boite de description"
+
+#: classes/SlideshowPluginInstaller.php:813
+#, gp-priority: normal
+msgid "Fit image into slide (stretching it)"
+msgstr "Adapter l'image dans la diapo (en l'étirant)"
+
+#: classes/SlideshowPluginInstaller.php:814
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:462
+#, gp-priority: normal
+msgid "Show title and description"
+msgstr "Montrer le titre et la description"
+
+#: classes/SlideshowPluginInstaller.php:815
+#, gp-priority: normal
+msgid "Hide description box, it will pop up when a mouse hovers over the slide"
+msgstr "Masquer la boite de description, la faire apparaître quand la souris survole la diapositive"
+
+#: classes/SlideshowPluginInstaller.php:816
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:464
+#, gp-priority: normal
+msgid "Automatically slide to the next slide"
+msgstr "Passer automatiquement à la diapo suivante"
+
+#: classes/SlideshowPluginInstaller.php:809
+#: classes/SlideshowPluginInstaller.php:810
+#: classes/SlideshowPluginInstaller.php:811
+#: classes/SlideshowPluginInstaller.php:812
+#: classes/SlideshowPluginInstaller.php:813
+#: classes/SlideshowPluginInstaller.php:814
+#: classes/SlideshowPluginInstaller.php:815
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:484
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:485
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:486
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:487
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:488
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:489
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:490
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:491
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:492
+#, gp-priority: normal
+msgid "Display"
+msgstr "Affichage"
+
+#: classes/SlideshowPluginInstaller.php:816
+#: classes/SlideshowPluginInstaller.php:817
+#: classes/SlideshowPluginInstaller.php:818
+#: classes/SlideshowPluginInstaller.php:819
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:493
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:494
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:495
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:496
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:497
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:498
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:499
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:500
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:501
+#, gp-priority: normal
+msgid "Control"
+msgstr "Contrôle"
+
+#: classes/SlideshowPluginInstaller.php:817
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:465
+#, gp-priority: normal
+msgid "Return to the beginning of the slideshow after last slide"
+msgstr "Retour au début du diaporama après la dernière diapositive"
+
+#: classes/SlideshowPluginInstaller.php:818
+#, gp-priority: normal
+msgid "Activate buttons (so the user can scroll through the slides)"
+msgstr "Activer les boutons (l’utilisateur pourra donc naviguer à travers les diapos)"
+
+#: classes/SlideshowPluginInstaller.php:819
+#, gp-priority: normal
+msgid "Show control panel (play and pause button)"
+msgstr "Montrer le panneau de contrôle (boutons play et pause)"
+
+#: classes/SlideshowPluginPostType.php:45
+#, gp-priority: normal
+msgid "Slideshows"
+msgstr "Diaporamas"
+
+#. #-#-#-#-#  tmp-slideshow-jquery-image-gallery.pot (Slideshow 2.3.0) 
+#. #-#-#-#-#
+#. Plugin Name of the plugin/theme
+#: classes/SlideshowPluginPostType.php:46
+#: views/SlideshowPluginWidget/form.php:9
+#, gp-priority: normal
+msgid "Slideshow"
+msgstr "Diaporama"
+
+#: classes/SlideshowPluginPostType.php:47
+#, gp-priority: normal
+msgid "Add New Slideshow"
+msgstr "Ajouter un nouveau diaporama"
+
+#: classes/SlideshowPluginPostType.php:48
+#, gp-priority: normal
+msgid "Edit slideshow"
+msgstr "Modifier le diaporama"
+
+#: classes/SlideshowPluginPostType.php:49
+#, gp-priority: normal
+msgid "New slideshow"
+msgstr "Nouveau diaporama"
+
+#: classes/SlideshowPluginPostType.php:50
+#, gp-priority: normal
+msgid "View slideshow"
+msgstr "Voir le diaporama"
+
+#: classes/SlideshowPluginPostType.php:51
+#, gp-priority: normal
+msgid "Search slideshows"
+msgstr "Chercher un diaporama"
+
+#: classes/SlideshowPluginPostType.php:52
+#: classes/SlideshowPluginPostType.php:53
+#, gp-priority: normal
+msgid "No slideshows found"
+msgstr "Aucun diaporama trouvé"
+
+#: classes/SlideshowPluginPostType.php:98
+#, gp-priority: normal
+msgid "Information"
+msgstr "Information"
+
+#: classes/SlideshowPluginPostType.php:107
+#, gp-priority: normal
+msgid "Slides List"
+msgstr "Liste de diapos"
+
+#: classes/SlideshowPluginPostType.php:116
+#, gp-priority: normal
+msgid "Slideshow Style"
+msgstr "Style du diaporama"
+
+#: classes/SlideshowPluginPostType.php:125
+#, gp-priority: normal
+msgid "Slideshow Settings"
+msgstr "Réglages du diaporama"
+
+#: views/SlideshowPluginPostType/slides.php:3
+#, gp-priority: normal
+msgid "Insert"
+msgstr "Insérer"
+
+#: views/SlideshowPluginPostType/slides.php:16
+#, gp-priority: normal
+msgid "Add slides to this slideshow by using one of the buttons above."
+msgstr "Ajouter les diapos à ce diaporama en utilisant un des boutons ci-dessus."
+
+#: classes/SlideshowPluginShortcode.php:147
+#, gp-priority: normal
+msgid "No slideshow selected."
+msgstr "Aucun diaporama choisi."
+
+#: classes/SlideshowPluginSlideInserter.php:77
+#, gp-priority: normal
+msgid "Are you sure you want to delete this slide?"
+msgstr "Etes-vous sur de supprimer cette diapo ? "
+
+#: classes/SlideshowPluginSlideInserter.php:78
+#, gp-priority: normal
+msgid "Insert image slide"
+msgstr "Insérer une diapositive image"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:456
+#, gp-priority: normal
+msgid "Maximum width. When maximum width is 0, maximum width is ignored"
+msgstr "Largeur maximum. Quand la largeur maximum est 0, la largeur maximum est ignoré."
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:457
+#, gp-priority: normal
+msgid "http://en.wikipedia.org/wiki/Aspect_ratio_(image)"
+msgstr "http://fr.wikipedia.org/wiki/Format_d’image"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:457
+#, gp-priority: normal
+msgid "More info"
+msgstr "Plus d’infos"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:457
+#, gp-priority: normal
+msgid "Proportional relationship%s between slideshow's width and height (width:height)"
+msgstr "Relation proportionnel%s entre la largeur du diaporama et la hauteur (largeur/hauteur)"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:458
+#, gp-priority: normal
+msgid "Slideshow's height"
+msgstr "Hauteur du diaporama"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:459
+#, gp-priority: normal
+msgid "Image behaviour"
+msgstr "Comportement de l’image"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:460
+#, gp-priority: normal
+msgid "Shrink slideshow's height when width shrinks"
+msgstr "Réduit la hauteur du diaporama quand la largeur diminue"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:461
+#, gp-priority: normal
+msgid "Enable responsiveness (Shrink slideshow's width when page's width shrinks)"
+msgstr "Activer le «responsive design» ou «design auto-adaptable». (Réduit la largeur du diaporama est la largeur page diminue)."
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:463
+#, gp-priority: normal
+msgid "Hide description box, pop up when mouse hovers over"
+msgstr "Masquer la boite de description, la faire apparaître au survol de la souris"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:466
+#, gp-priority: normal
+msgid "Pause slideshow when mouse hovers over"
+msgstr "Mettre en pause le diaporama au survol de la souris"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:467
+#, gp-priority: normal
+msgid "Activate navigation buttons"
+msgstr "Activer les boutons de navigation"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:468
+#, gp-priority: normal
+msgid "Hide navigation buttons, show when mouse hovers over"
+msgstr "Masquer les boutons de navigation, les afficher au survol de la souris"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:469
+#, gp-priority: normal
+msgid "Activate pagination"
+msgstr "Activer le foliotage (ou pagination)"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:470
+#, gp-priority: normal
+msgid "Hide pagination, show when mouse hovers over"
+msgstr "Masquer le foliotage, l’afficher au survol de la souris"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:471
+#, gp-priority: normal
+msgid "Activate control panel (play and pause button)"
+msgstr "Activer les commandes de contrôle (bouton lecture et pause)"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:472
+#, gp-priority: normal
+msgid "Hide control panel, show when mouse hovers over"
+msgstr "Masquer les commandes de contrôle, les afficher au survol de la souris"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:473
+#, gp-priority: normal
+msgid "Wait until the next slide has loaded before showing it"
+msgstr "Attendre le chargement de la diapositive suivante avant de l’afficher"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:474
+#, gp-priority: normal
+msgid "Show a loading icon until the first slide appears"
+msgstr "Afficher une icône de chargement jusqu’à ce que la première diapositive apparaisse"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:475
+#, gp-priority: normal
+msgid "Randomize slides"
+msgstr "Diapos aléatoires"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:476
+#, gp-priority: normal
+msgid "Avoid content filter (disable if '%s' is shown)"
+msgstr "Éviter filtre de contenu (désactiver si '%s' est affiché)"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Slide Left"
+msgstr "Glissement à gauche"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Slide Right"
+msgstr "Glissement à droite"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Slide Up"
+msgstr "Glissement vers le haut"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Slide Down"
+msgstr "Glissement vers le bas"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Direct Fade"
+msgstr "Fondu direct"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:480
+#, gp-priority: normal
+msgid "Random Animation"
+msgstr "Animation aléatoire"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:488
+#, gp-priority: normal
+msgid "Natural and centered"
+msgstr "Naturel et centré"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:488
+#, gp-priority: normal
+msgid "Crop to fit"
+msgstr "Rogner pour s’adapter"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:488
+#, gp-priority: normal
+msgid "Stretch to fit"
+msgstr "Étiré pour s’adapter"
+
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:502
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:503
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:504
+#: classes/SlideshowPluginSlideshowSettingsHandler.php:505
+#, gp-priority: normal
+msgid "Miscellaneous"
+msgstr "Divers"
+
+#: classes/SlideshowPluginWidget.php:23
+#, gp-priority: normal
+msgid "Enables you to show your slideshows in the widget area of your website."
+msgstr "Afficher vos présentations dans la zone de widgets de votre site web."
+
+#: classes/SlideshowPluginWidget.php:29
+#, gp-priority: normal
+msgid "Slideshow Widget"
+msgstr "Widget diaporama"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:48
+#, gp-priority: normal
+msgid "Default stylesheets"
+msgstr "Feuille de styles par défaut"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:62
+#, gp-priority: normal
+msgid "Create a new custom style from this style"
+msgstr "Créer un nouveau style personnalisé depuis ce style"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:64
+#, gp-priority: normal
+msgid "Customize"
+msgstr "Personnaliser"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:78
+#, gp-priority: normal
+msgid "Custom stylesheets"
+msgstr "Style personnalisé"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:91
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:174
+#, gp-priority: normal
+msgid "Edit this style"
+msgstr "Éditer ce style"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:93
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:176
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:118
+#, gp-priority: normal
+msgid "Edit"
+msgstr "Modifier"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:100
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:183
+#, gp-priority: normal
+msgid "Delete this style"
+msgstr "Supprimer ce style"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:102
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:185
+#, gp-priority: normal
+msgid "Delete"
+msgstr "Supprimer"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:112
+#, gp-priority: normal
+msgid "Click 'Customize' to create a new custom stylesheet."
+msgstr "Cliquez sur 'Personnaliser' pour créer une nouvelle feuille de style personnalisée"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:132
+#, gp-priority: normal
+msgid "Select a stylesheet to start customizing it."
+msgstr "Sélectionner une feuille de style pour commencer à la personnaliser"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:141
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:194
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:126
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:19
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:151
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:86
+#: views/SlideshowPluginWidget/form.php:4
+#, gp-priority: normal
+msgid "Title"
+msgstr "Titre"
+
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:150
+#: views/SlideshowPluginGeneralSettings/custom-styles-tab.php:202
+#, gp-priority: normal
+msgid "Style"
+msgstr "Style"
+
+#: views/SlideshowPluginGeneralSettings/default-slideshow-settings-tab.php:13
+#, gp-priority: normal
+msgid "Note"
+msgstr "Note"
+
+#: views/SlideshowPluginGeneralSettings/default-slideshow-settings-tab.php:19
+#, gp-priority: normal
+msgid "The settings set on this page apply only to newly created slideshows and therefore do not alter any existing ones. To adapt a slideshow's settings, %sclick here.%s"
+msgstr "Les réglages définis sur cette page s’applique uniquement aux nouveaux diaporamas créés et par conséquent n’altère pas ceux existants. Pour modifier les réglages d’un diaporama, %scliquez ici.%s"
+
+#: views/SlideshowPluginGeneralSettings/default-slideshow-settings-tab.php:31
+#: views/SlideshowPluginGeneralSettings/general-settings.php:17
+#, gp-priority: normal
+msgid "Default Slideshow Settings"
+msgstr "Réglages par défaut du diaporama"
+
+#: views/SlideshowPluginGeneralSettings/default-slideshow-settings-tab.php:43
+#: views/SlideshowPluginPostType/settings.php:13
+#, gp-priority: normal
+msgid "settings"
+msgstr "réglages"
+
+#: views/SlideshowPluginGeneralSettings/default-slideshow-settings-tab.php:79
+#, gp-priority: normal
+msgid "Default Slideshow Stylesheet"
+msgstr "Feuille de style par défaut"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:14
+#, gp-priority: normal
+msgid "Add slideshows"
+msgstr "Ajouter un (des) diaporama(s)"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:15
+#, gp-priority: normal
+msgid "Edit slideshows"
+msgstr "Éditer un (des) diaporama(s)"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:16
+#, gp-priority: normal
+msgid "Delete slideshows"
+msgstr "Supprimer un (des) diaporama(s)"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:23
+#, gp-priority: normal
+msgid "User Capabilities"
+msgstr "Permissions utilisateurs"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:25
+#, gp-priority: normal
+msgid "Select the user roles that will able to perform certain actions."
+msgstr "Sélectionner les rôles des utilisateurs capables d’effectuer certaines actions."
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:41
+#, gp-priority: normal
+msgid "Untitled role"
+msgstr "Rôle sans titre"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:68
+#, gp-priority: normal
+msgid "Settings"
+msgstr "Réglages"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:72
+#, gp-priority: normal
+msgid "Stylesheet location"
+msgstr "Chemin de la feuille de style"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:75
+#, gp-priority: normal
+msgid "top"
+msgstr "haut"
+
+#: views/SlideshowPluginGeneralSettings/general-settings-tab.php:76
+#, gp-priority: normal
+msgid "bottom"
+msgstr "bas"
+
+#: views/SlideshowPluginGeneralSettings/general-settings.php:18
+#, gp-priority: normal
+msgid "Custom Styles"
+msgstr "Styles personnalisés"
+
+#: views/SlideshowPluginPostType/information.php:3
+#, gp-priority: normal
+msgid "To use this slideshow in your website either add this piece of shortcode to your posts or pages"
+msgstr "Pour utiliser ce diaporama sur votre site web, ajoutez ce morceau de code dans vos articles ou pages"
+
+#: views/SlideshowPluginPostType/information.php:7
+#, gp-priority: normal
+msgid "Or add this piece of code to where ever in your website you want to place the slideshow"
+msgstr "Ou ajoutez ce morceau de code là où vous souhaitez afficher le diaporama"
+
+#: views/SlideshowPluginPostType/information.php:11
+#, gp-priority: normal
+msgid "Or go to the %swidgets page%s and show the slideshow as a widget."
+msgstr "Ou aller sur la %swidgets page%s et afficher le diaporama en tant que widget"
+
+#: views/SlideshowPluginPostType/settings.php:27
+#: views/SlideshowPluginPostType/style-settings.php:12
+#, gp-priority: normal
+msgid "Default"
+msgstr "Par défaut"
+
+#: views/SlideshowPluginPostType/slides.php:6
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:10
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:75
+#, gp-priority: normal
+msgid "Text slide"
+msgstr "Diapositive texte"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:141
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:34
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:166
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:101
+#, gp-priority: normal
+msgid "Description"
+msgstr "Description"
+
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:52
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:119
+#, gp-priority: normal
+msgid "Background color"
+msgstr "Couleur du fond"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:156
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:60
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:181
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:127
+#, gp-priority: normal
+msgid "URL"
+msgstr "URL"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:159
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:63
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:184
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:130
+#, gp-priority: normal
+msgid "Open URL in"
+msgstr "Ouvrir l’URL dans"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:161
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:65
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:186
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:132
+#, gp-priority: normal
+msgid "Same window"
+msgstr "Même fenetre"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:162
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:66
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:187
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:133
+#, gp-priority: normal
+msgid "New window"
+msgstr "Nouvelle fenêtre"
+
+#: views/SlideshowPluginPostType/slides.php:7
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:95
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:32
+#, gp-priority: normal
+msgid "Video slide"
+msgstr "Diapositive vidéo"
+
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:104
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:41
+#, gp-priority: normal
+msgid "Youtube Video ID"
+msgstr "ID Vidéo Youtube"
+
+#: views/SlideshowPluginPostType/slides.php:5
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:107
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:136
+#, gp-priority: normal
+msgid "Image slide"
+msgstr "Diapositive image"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:180
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:77
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:118
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:204
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:144
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:55
+#, gp-priority: normal
+msgid "Delete slide"
+msgstr "Supprimer la diapositive"
+
+#: views/SlideshowPluginPostType/style-settings.php:22
+#, gp-priority: normal
+msgid "Custom styles can be created and customized %shere%s."
+msgstr "Les styles personnalisés peuvent être créés et modifiés %sici%s."
+
+#: views/SlideshowPluginPostType/support-plugin.php:4
+#, gp-priority: normal
+msgid "Help to keep this plugin free!"
+msgstr "Aidez à maintenir ce plugin gratuit"
+
+#: views/SlideshowPluginPostType/support-plugin.php:7
+#, gp-priority: normal
+msgid "In order to keep you provided with the newest features, updates and bug fixes, a lot of motivation is required. Therefore I'm kindly asking you to consider making a small donation to the plugin or rating it as 5-stars on Wordpress.org. Thank you in advance!"
+msgstr "Améliorer ce plugin, maintenir le forum d'aide et pousser des corrections demande beaucoup de motivation. En conséquence, pouvez-vous envisager une petite donation ou alors attribuer 5 étoiles à ce plugin sur Wordpress.org. Merci à vous !"
+
+#: views/SlideshowPluginPostType/support-plugin.php:16
+#, gp-priority: normal
+msgid "Rate on Wordpress.org"
+msgstr "Evaluer sur Wordpress.org"
+
+#: views/SlideshowPluginPostType/support-plugin.php:25
+#, gp-priority: normal
+msgid "Frequently Asked Questions (FAQ)"
+msgstr "Questions fréquentes (FAQ)"
+
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:6
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:11
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:20
+#, gp-priority: normal
+msgid "Insert a Slideshow"
+msgstr "Insérer un diaporama"
+
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:14
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:53
+#, gp-priority: normal
+msgid "Insert Slideshow"
+msgstr "Insérer diaporama"
+
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:29
+#, gp-priority: normal
+msgid "Select a slideshow"
+msgstr "Sélectionner un diaporama"
+
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:38
+#: views/SlideshowPluginWidget/form.php:14
+#, gp-priority: normal
+msgid "Untitled slideshow"
+msgstr "Diaporama sans nom"
+
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:58
+#, gp-priority: normal
+msgid "Cancel"
+msgstr "Annuler"
+
+#: views/SlideshowPluginShortcode/shortcode-inserter.php:69
+#, gp-priority: normal
+msgid "It seems you haven't created any slideshows yet. %sYou can create a slideshow here!%s"
+msgstr "Il semble que vous n'avez pas encore crée de diaporama.  %sVous pouvez le faire ici%s"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:174
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:198
+#, gp-priority: normal
+msgid "Alternative text"
+msgstr "texte alternatif"
+
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:49
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:116
+#, gp-priority: normal
+msgid "Text color"
+msgstr "Couleur du texte"
+
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:54
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:121
+#, gp-priority: normal
+msgid "(Leave empty for a transparent background)"
+msgstr "(laisser un espace pour un fond transparent)"
+
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:111
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:48
+#, gp-priority: normal
+msgid "Show related videos"
+msgstr "Montrer les vidéos similaires"
+
+#: views/SlideshowPluginWidget/form.php:11
+#, gp-priority: normal
+msgid "Random Slideshow"
+msgstr "Diaporama aléatoire"
+
+#: views/SlideshowPlugin/slideshow.php:42
+#, gp-priority: normal
+msgid "Pause"
+msgstr "Pause"
+
+#: classes/SlideshowPluginPostType.php:326
+#, gp-priority: normal
+msgid "Copy"
+msgstr "Copier"
+
+#: views/SlideshowPlugin/slideshow.php:45
+#, gp-priority: normal
+msgid "Next"
+msgstr "Suivant"
+
+#: classes/SlideshowPluginPostType.php:275
+#, gp-priority: normal
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+#: views/SlideshowPlugin/slideshow.php:44
+#, gp-priority: normal
+msgid "Previous"
+msgstr "Précédent"
+
+#: views/SlideshowPluginSlideshowSlide/backend_attachment.php:96
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:5
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:90
+#: views/SlideshowPluginSlideshowSlide/backend_templates.php:131
+#: views/SlideshowPluginSlideshowSlide/backend_text.php:64
+#: views/SlideshowPluginSlideshowSlide/backend_video.php:27
+#, gp-priority: normal
+msgid "Click to toggle"
+msgstr "Cliquez pour déployer"

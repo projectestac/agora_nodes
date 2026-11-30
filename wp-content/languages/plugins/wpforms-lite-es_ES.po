@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WPForms &#8211; Easy Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Surveys, &amp; More - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-06 16:57:14+0000\n"
+"PO-Revision-Date: 2024-08-11 16:48:22+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -4487,15 +4487,15 @@ msgstr "Todos"
 #: src/Admin/Forms/BulkActions.php:372
 msgid "%d form was successfully permanently deleted."
 msgid_plural "%d forms were successfully permanently deleted."
-msgstr[0] "%d formulario se ha borrado correctamente de forma permanente."
-msgstr[1] "%d formularios se han borrado correctamente de forma permanente."
+msgstr[0] "%d formulario borrado correctamente de forma permanente."
+msgstr[1] "%d formularios borrados correctamente de forma permanente."
 
 #. translators: %d - trashed forms count.
 #: src/Admin/Forms/BulkActions.php:358
 msgid "%d form was successfully moved to Trash."
 msgid_plural "%d forms were successfully moved to Trash."
-msgstr[0] "%d formulario se ha movido correctamente a la papelera."
-msgstr[1] "%d formularios se han movido correctamente a la papelera."
+msgstr[0] "%d fomulario movido correctamente a la papelera."
+msgstr[1] "%d formularios movidos correctamente a la papelera."
 
 #: src/Admin/Forms/BulkActions.php:285 src/Admin/Forms/Views.php:713
 #: src/Admin/Payments/Views/Overview/Table.php:498
@@ -8374,8 +8374,8 @@ msgstr "Número de formularios por página:"
 #: src/Admin/Forms/BulkActions.php:379
 msgid "%d form was successfully duplicated."
 msgid_plural "%d forms were successfully duplicated."
-msgstr[0] "%d formulario ha sido duplicado correctamente."
-msgstr[1] "%d formularios han sido duplicados correctamente."
+msgstr[0] "%d formulario duplicado correctamente."
+msgstr[1] "%d formularios duplicados correctamente."
 
 #: src/Admin/Forms/BulkActions.php:337
 msgid "Security check failed. Please try again."
@@ -8390,8 +8390,8 @@ msgstr "se han eliminado con éxito %d etiquetas."
 #: src/Admin/Forms/BulkActions.php:365
 msgid "%d form was successfully restored."
 msgid_plural "%d forms were successfully restored."
-msgstr[0] "%d formulario ha sido restaurado correctamente."
-msgstr[1] "%d formularios han sido restaurados correctamente."
+msgstr[0] "%d formulario restaurado correctamente."
+msgstr[1] "%d formularios restaurados correctamente."
 
 #: src/Admin/Forms/Views.php:623 templates/builder/field-context-menu.php:34
 msgid "Duplicate"
