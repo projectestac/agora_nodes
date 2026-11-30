@@ -1350,6 +1350,12 @@ add_filter('astra_local_docs_base_url', function ($url) {
     return $url . DB_NAME . '/';
 });
 
+// Astra: Replace the message shown when there is no content (empty archives and template-parts/content-none.php).
+add_filter('astra_default_strings', function ($strings) {
+    $strings['string-content-nothing-found-message'] = __('No posts found. You can try searching.', 'astra-nodes');
+    return $strings;
+});
+
 // Reorder the posts to show sticky posts first. The filter is permanent and checks the query it receives, so
 // nested queries run by other plugins during pre_get_posts (i.e. BuddyPress Docs) can't interfere with it.
 add_filter('posts_orderby', 'astra_nodes_custom_orderby_stickies', 10, 2);

@@ -467,3 +467,6 @@ msgstr "Articles per pàgina"
 
 msgid "Enable infinite scroll"
 msgstr "Activa el desplaçament infinit"
+
+msgid "No posts found. You can try searching."
+msgstr "No s’ha trobat cap article. Podeu provar de fer una cerca."
