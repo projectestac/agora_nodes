@@ -237,7 +237,16 @@ if ( wp_is_block_theme() ) {
 }
 
 // Font Library menu item.
+// XTEC ************ MODIFICAT - Block access to font library to all users but xtecadmin
+// 2026.11.30 @aginard
+if (is_xtec_super_admin()) {
+	$submenu['themes.php'][9] = array( __( 'Fonts' ), 'edit_theme_options', 'font-library.php' );
+}
+// ************ ORIGINAL
+/*
 $submenu['themes.php'][9] = array( __( 'Fonts' ), 'edit_theme_options', 'font-library.php' );
+*/
+// ************ FI
 
 $customize_url = add_query_arg( 'return', urlencode( remove_query_arg( wp_removable_query_args(), wp_unslash( $_SERVER['REQUEST_URI'] ) ) ), 'customize.php' );
 
