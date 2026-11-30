@@ -2846,6 +2846,19 @@ add_action('admin_enqueue_scripts', function () {
 
 });
 
+// Media library (grid mode): Remove the parameter ccentre, added by the rewrite rules, from the query of the grid.
+// upload.php builds the query from $_GET, and wp.media only observes the uploader queue (to show the files being
+// uploaded and their progress) when the query has no arguments other than a few known ones.
+add_action('admin_enqueue_scripts', function ($hook_suffix) {
+    if ($hook_suffix === 'upload.php') {
+        wp_add_inline_script(
+            'media-grid',
+            'if (window._wpMediaGridSettings && _wpMediaGridSettings.queryVars) { delete _wpMediaGridSettings.queryVars.ccentre; }',
+            'before'
+        );
+    }
+});
+
 // Gutenberg: Change default configuration.
 add_filter('block_editor_settings_all', function ($settings) {
 
