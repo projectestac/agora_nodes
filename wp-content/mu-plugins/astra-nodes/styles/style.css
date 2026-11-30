@@ -664,28 +664,32 @@ div.ast-breadcrumbs-wrapper {
     background: none !important;
 }
 
-.slick-next:before {
-    content: "\f105";
+/* The arrows are circles of fixed size, so they don't depend on the metrics of the glyph. */
+.slick-next:before,
+.slick-prev:before {
+    display: inline-block;
+    box-sizing: border-box;
+    position: relative;
+    top: -9px;
+    width: 47px;
+    height: 47px;
+    line-height: 47px;
+    padding: 0;
     font-family: 'FontAwesome';
     background-color: var(--ast-global-color-1);
-    border-radius: 25px;
+    border-radius: 50%;
     font-size: 30px;
-    padding: 8px 18px;
     color: white !important;
     text-align: center;
     text-shadow: none;
 }
 
+.slick-next:before {
+    content: "\f105";
+}
+
 .slick-prev:before {
     content: "\f104";
-    font-family: 'FontAwesome';
-    background-color: var(--ast-global-color-1);
-    border-radius: 25px;
-    font-size: 30px;
-    padding: 8px 18px;
-    color: white !important;
-    text-align: center;
-    text-shadow: none;
 }
 
 .grid-item:hover {
@@ -1954,7 +1958,11 @@ figure.wp-lightbox-container > img:first-child {
     }
 
     .slick-prev:before, .slick-next:before {
-        padding: 8px 14px;
+        top: -8px;
+        left: -2px;
+        width: 42px;
+        height: 42px;
+        line-height: 42px;
         font-size: 26px;
     }
 
