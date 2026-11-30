@@ -2846,6 +2846,24 @@ add_action('admin_enqueue_scripts', function () {
 
 });
 
+// Writing settings: Only xtecadmin can configure "Post via email" and "Update Services". The filters hide the sections
+// in options-writing.php and remove the mail server options from the allowed options in options.php. They only apply
+// in the admin area, because wp-mail.php checks enable_post_by_email_configuration to fetch the posts sent by email.
+add_filter('enable_post_by_email_configuration', function ($enabled) {
+    return (is_admin() && !is_xtec_super_admin()) ? false : $enabled;
+});
+add_filter('enable_update_services_configuration', function ($enabled) {
+    return (is_admin() && !is_xtec_super_admin()) ? false : $enabled;
+});
+// options.php saves every allowed option, setting to null the ones not sent by the form. default_email_category and
+// ping_sites are always allowed, so they must be removed for the users that can't see their fields.
+add_filter('allowed_options', function ($allowed_options) {
+    if (!is_xtec_super_admin() && isset($allowed_options['writing'])) {
+        $allowed_options['writing'] = array_values(array_diff($allowed_options['writing'], ['default_email_category', 'ping_sites']));
+    }
+    return $allowed_options;
+});
+
 // Media library (grid mode): Remove the parameter ccentre, added by the rewrite rules, from the query of the grid.
 // upload.php builds the query from $_GET, and wp.media only observes the uploader queue (to show the files being
 // uploaded and their progress) when the query has no arguments other than a few known ones.
