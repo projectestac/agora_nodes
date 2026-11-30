@@ -194,8 +194,9 @@ switch ( $action ) {
                 // XTEC ************ AFEGIT - Only xtecadmin is allowed to edit xtecadmin
                 // 2014.09.03 @aginard
                 // 2015.07.31 @nacho
+                // 2026.11.30 @aginard
                 if (!is_xtec_super_admin()){
-                    if ( $profileuser->user_login == get_xtecadmin_username() ) {
+                    if ( $profile_user->user_login == get_xtecadmin_username() ) {
                         wp_die(__('You do not have permission to edit this user.'));
                     }
                }

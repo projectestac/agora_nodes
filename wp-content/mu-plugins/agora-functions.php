@@ -2846,6 +2846,25 @@ add_action('admin_enqueue_scripts', function () {
 
 });
 
+// Users: Only xtecadmin can edit, delete, promote or remove xtecadmin. Applies to all the paths that check these
+// capabilities: user-edit.php (view and update), users.php, the REST API and the application passwords.
+add_filter('map_meta_cap', function ($caps, $cap, $user_id, $args) {
+    global $isAgora;
+
+    if (!$isAgora || empty($args[0]) || !in_array($cap, ['edit_user', 'delete_user', 'promote_user', 'remove_user'], true)) {
+        return $caps;
+    }
+
+    $target = get_userdata((int)$args[0]);
+    $user = get_userdata((int)$user_id);
+
+    if ($target && $target->user_login === get_xtecadmin_username() && (!$user || $user->user_login !== get_xtecadmin_username())) {
+        $caps[] = 'do_not_allow';
+    }
+
+    return $caps;
+}, 10, 4);
+
 // Writing settings: Only xtecadmin can configure "Post via email" and "Update Services". The filters hide the sections
 // in options-writing.php and remove the mail server options from the allowed options in options.php. They only apply
 // in the admin area, because wp-mail.php checks enable_post_by_email_configuration to fetch the posts sent by email.
