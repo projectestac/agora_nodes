@@ -10,6 +10,13 @@
 /** WordPress Administration Bootstrap */
 require_once __DIR__ . '/admin.php';
 
+// XTEC ************ AFEGIT - Block access to font library to all users but xtecadmin
+// 2026.11.30 @aginard
+if (!is_xtec_super_admin()) {
+    wp_die( __( 'You do not have sufficient permissions to manage options for this site.' ) );
+}
+// ************ FI
+
 if ( ! current_user_can( 'edit_theme_options' ) ) {
 	wp_die(
 		'<h1>' . __( 'You need a higher level of permission.' ) . '</h1>' .
