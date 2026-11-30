@@ -435,3 +435,7 @@ msgstr ""
 #: astra-nodes/includes/front_page_slider.php:69
 msgid "Slide"
 msgstr ""
+
+#: astra-functions.php
+msgid "No posts found. You can try searching."
+msgstr ""
