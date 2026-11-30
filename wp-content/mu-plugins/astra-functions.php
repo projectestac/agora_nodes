@@ -114,9 +114,11 @@ add_action('admin_init', function () {
     add_action('welcome_panel', function () {
         ?>
         <div class="welcome-panel-content">
-            <div class="welcome-panel-header">
-                <h2><?php _e('Welcome to Nodes', 'astra-nodes'); ?></h2>
-                <p><?php _e('Web platform for the schools in Catalonia', 'astra-nodes'); ?> </p>
+            <div class="welcome-panel-header-wrap">
+                <div class="welcome-panel-header">
+                    <h2><?php _e('Welcome to Nodes', 'astra-nodes'); ?></h2>
+                    <p><?php _e('Web platform for the schools in Catalonia', 'astra-nodes'); ?> </p>
+                </div>
             </div>
             <div class="welcome-panel-column-container">
                 <div class="welcome-panel-column">
