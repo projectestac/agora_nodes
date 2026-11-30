@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Interactive Content – H5P - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-09-12 14:48:49+0000\n"
+"PO-Revision-Date: 2026-09-25 06:55:28+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -88,16 +88,6 @@ msgstr "Sous-type"
 msgid "Type"
 msgstr "Type"
 
-#: admin/class-h5p-privacy-policy.php:381
-#: admin/class-h5p-privacy-policy.php:435
-msgid "Created at"
-msgstr "Créé à"
-
-#: admin/class-h5p-privacy-policy.php:339
-#: admin/class-h5p-privacy-policy.php:439
-msgid "Updated at"
-msgstr "Mis à jour à"
-
 #: admin/class-h5p-privacy-policy.php:335
 msgid "Invalidate"
 msgstr "Invalide"
@@ -140,6 +130,16 @@ msgstr "ID de l’utilisateur/utilisatrice"
 #: admin/class-h5p-privacy-policy.php:404
 msgid "Events"
 msgstr "Évènements"
+
+#: admin/class-h5p-privacy-policy.php:339
+#: admin/class-h5p-privacy-policy.php:439
+msgid "Updated at"
+msgstr "Mis à jour le"
+
+#: admin/class-h5p-privacy-policy.php:381
+#: admin/class-h5p-privacy-policy.php:435
+msgid "Created at"
+msgstr "Créé le"
 
 #: admin/class-h5p-privacy-policy.php:77
 msgid "If you use interactive content that contains a video that is hosted on YouTube, YouTube will set cookies on your computer. YouTube uses these cookies to help them and their partners to analyze the traffic to their websites. Please consult %s for details. It is our legitimate interest to use YouTube, because we we need their services for our interactive content and would not be able to provide you with their video content features otherwise."
