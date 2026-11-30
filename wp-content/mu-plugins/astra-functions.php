@@ -74,6 +74,12 @@ add_action('wp_enqueue_scripts', function () {
     if (is_plugin_active('getwid/getwid.php')) {
         wp_enqueue_script('slick', getwid_get_plugin_url('vendors/slick/slick/slick.min.js'), ['jquery'], '1.9.0', true);
     }
+    // Since WordPress 6.9, classic themes (Astra) load the styles of each core block only when the block is rendered.
+    // The cards and the notice of the front page are written in HTML with the classes of the block Columns, which is
+    // never rendered, so its styles must be enqueued explicitly.
+    if (is_front_page() && wp_style_is('wp-block-columns', 'registered')) {
+        wp_enqueue_style('wp-block-columns');
+    }
 });
 
 // Preload the solid font of Font Awesome, used by the icons of the header, so they are shown as soon as possible. Fonts
