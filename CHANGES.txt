@@ -4,6 +4,24 @@ More information on each of the fixes can be found in the project
 development home at https://github.com/projectestac/agora_nodes
 
 
+Changes 26.12.10
+---------------------------------------------------------------------------------------
+- Upgraded WordPress to version 7.1.5
+- Reworked some XTEC patches
+- Updated all translations
+- agora-functions: Show upload progress in the media library grid
+- Nodes 2: Replaced Astra's "nothing found" message
+- Nodes 2: Made slider arrows perfect circles
+- Nodes 2: Fixes for compatibility with WordPress 7.1
+- add-to-any: Upgraded plugin
+- blogger-importer: Upgraded plugin
+- getwid: Upgraded plugin
+- import-users-from-csv-with-meta: Escaped translated strings in export page JavaScript
+- tinymce-advanced: Upgraded plugin
+- wordpress-importer: Upgraded plugin
+- Theme reactor: Removed references to removed plugins
+
+
 Changes 26.11.16
 ---------------------------------------------------------------------------------------
 - bbpress-enable-tinymce-visual-tab: Removed plugin
