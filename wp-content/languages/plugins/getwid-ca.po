@@ -2,29 +2,130 @@
 # This file is distributed under the same license as the Plugins - Getwid &#8211; Gutenberg Blocks - Stable (latest release) package.
 msgid ""
 msgstr ""
-"Project-Id-Version: Plugins - Getwid &#8211; Gutenberg Blocks - Stable (latest release)\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2025-09-23 09:41+0200\n"
-"Last-Translator: Toni Ginard <toni.ginard@gmail.com>\n"
-"Language-Team: \n"
-"Language: ca\n"
+"PO-Revision-Date: 2026-06-16 15:24:35+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ca\n"
+"Project-Id-Version: Plugins - Getwid &#8211; Gutenberg Blocks - Stable (latest release)\n"
 
 #: includes/rest-api.php:222
 msgid "Please provide a valid URL."
 msgstr "Proporcioneu un URL vàlid."
 
-#: includes/settings-page.php:267
+#: includes/settings-page.php:375
 msgid "Default width of the content area in the Section block. Leave empty to use $content_width set in your theme. Set 0 to disable this option and control it via CSS."
 msgstr "Amplada per defecte de l'àrea de contingut al bloc Secció. Deixeu-ho buit per utilitzar $content_width establert al tema. Establiu 0 per a desactivar aquesta opció i controlar-la mitjançant CSS."
 
-#: includes/blocks/content-slider.php:52 assets/js/editor.blocks.js:23
+#: includes/blocks/content-slider.php:21
+#: assets/blocks/content-slider/content-slider/index.js:6
 msgid "Content Slider"
 msgstr "Carrusel de contingut"
+
+#: includes/blocks/template-parts/post-custom-field.php:22
+#: assets/blocks/template-parts/post-custom-field/index.js:1
+msgid "Custom Field"
+msgstr "Camp personalitzat"
+
+#: includes/blocks/template-parts/post-meta.php:22
+#: assets/blocks/template-parts/post-meta/index.js:1
+msgid "Meta"
+msgstr "Meta"
+
+#: includes/blocks/template-parts/post-featured-background-image.php:22
+#: assets/blocks/template-parts/post-featured-background-image/index.js:1
+msgid "Background Featured Image"
+msgstr "Imatge destacada en segon pla"
+
+#: includes/blocks/template-parts/post-tags.php:22
+#: assets/blocks/template-parts/post-tags/index.js:1
+msgid "Tags"
+msgstr "Etiquetes"
+
+#: includes/blocks/template-parts/post-comments.php:22
+#: assets/blocks/template-parts/post-comments/index.js:1
+msgid "Comments"
+msgstr "Comentaris"
+
+#: includes/blocks/template-parts/post-categories.php:22
+#: assets/blocks/template-parts/post-categories/index.js:1
+msgid "Categories"
+msgstr "Categories"
+
+#: includes/blocks/template-parts/post-content.php:22
+#: assets/blocks/image-hotspot/index.js:1
+#: assets/blocks/template-parts/post-content/index.js:1
+msgid "Content"
+msgstr "Contingut"
+
+#: includes/blocks/template-parts/post-featured-image.php:22
+#: assets/blocks/template-parts/post-featured-image/index.js:1
+msgid "Featured Image"
+msgstr "Imatge destacada"
+
+#: includes/blocks/template-parts/acf/wysiwyg.php:22
+#: assets/blocks/template-parts/acf/wysiwyg/index.js:1
+msgid "ACF Wysiwyg"
+msgstr "ACF Wysiwyg"
+
+#: includes/blocks/template-parts/acf/select.php:22
+#: assets/blocks/template-parts/acf/select/index.js:1
+msgid "ACF Select"
+msgstr "Selecció ACF"
+
+#: includes/blocks/template-parts/acf/image.php:22
+#: assets/blocks/template-parts/acf/image/index.js:1
+msgid "ACF Image"
+msgstr "Imatge ACF"
+
+#: includes/blocks/template-parts/acf/background-image.php:22
+#: assets/blocks/template-parts/acf/background-image/index.js:1
+msgid "ACF Background Image"
+msgstr "Imatge de fons ACF"
+
+#: includes/blocks/template-parts/post-button.php:22
+#: assets/blocks/button-group/index.js:1
+#: assets/blocks/template-parts/post-button/index.js:1
+msgid "Button"
+msgstr "Botó"
+
+#: includes/blocks/template-parts/post-link.php:22
+#: assets/blocks/banner/index.js:1 assets/blocks/icon/index.js:1
+#: assets/blocks/social-links/index.js:1
+#: assets/blocks/template-parts/post-link/index.js:1
+msgid "Link"
+msgstr "Enllaç"
+
+#: includes/blocks/template-parts/post-author.php:22
+#: assets/blocks/template-parts/post-author/index.js:1
+#: assets/components/index.js:4
+msgid "Author"
+msgstr "Autor"
+
+#: includes/blocks/template-parts/post-date.php:22
+#: assets/blocks/template-parts/post-date/index.js:1
+#: assets/components/index.js:4
+msgid "Date"
+msgstr "Data"
+
+#: includes/blocks/template-parts/post-layout-helper.php:17
+#: assets/blocks/countdown/index.js:1 assets/blocks/custom-post-type/index.js:1
+#: assets/blocks/icon-box/index.js:1 assets/blocks/icon/index.js:1
+#: assets/blocks/image-box/index.js:1 assets/blocks/recent-posts/index.js:1
+#: assets/blocks/social-links/index.js:1 assets/blocks/tabs/tabs/index.js:1
+#: assets/blocks/template-parts/post-layout-helper/index.js:1
+#: assets/components/index.js:5
+msgid "Layout"
+msgstr "Disposició"
+
+#: includes/blocks/template-parts/post-title.php:22
+#: assets/blocks/image-hotspot/index.js:1
+#: assets/blocks/template-parts/post-title/index.js:1
+#: assets/components/index.js:4
+msgid "Title"
+msgstr "Títol"
 
 #. translators: %d is a comments count
 #: includes/templates/recent-posts/post.php:90
@@ -39,17 +140,19 @@ msgid "Subscribe"
 msgstr "Subscriu-te"
 
 #: includes/templates/contact-form/field-textarea.php:8
-#: assets/js/editor.blocks.js:23
+#: assets/blocks/contact-form/field-textarea/index.js:1
 msgid "Message"
 msgstr "Missatge"
 
 #: includes/templates/contact-form/field-name.php:8
-#: assets/js/editor.blocks.js:23
+#: assets/blocks/contact-form/field-name/index.js:1
+#: assets/blocks/map/index.js:1
 msgid "Name"
 msgstr "Nom"
 
 #: includes/templates/contact-form/field-email.php:8
-#: includes/templates/mailchimp/field-email.php:8 assets/js/editor.blocks.js:23
+#: includes/templates/mailchimp/field-email.php:8
+#: assets/blocks/mailchimp/mailchimp-field-email/index.js:1
 msgid "Email address"
 msgstr "Adreça electrònica"
 
@@ -57,147 +160,123 @@ msgstr "Adreça electrònica"
 msgid "Submit"
 msgstr "Envia"
 
-#: includes/settings-page.php:489
-msgid "These settings may break some blocks in posts loaded via Ajax. These settings may not work together with optimization plugins."
-msgstr "Aquesta configuració pot trencar alguns blocs en articles carregats mitjançant l'Ajax. És possible que aquests paràmetres no funcionin conjuntament amb els connectors d'optimització."
-
-#: includes/settings-page.php:485
-msgid "If this option is on, all CSS files of blocks will be moved to header for better theme compatibility. If your theme has custom styling for Getwid blocks, its styles will be applied first."
-msgstr "Si aquesta opció està activada, tots els fitxers CSS dels blocs es mouran a la capçalera per a una millor compatibilitat amb el tema. Si el tema té estil personalitzat per als blocs Getwid, els seus estils s'aplicaran primer."
-
-#: includes/settings-page.php:482
-msgid "Aggregate all CSS files of blocks in header"
-msgstr "Agregació de tots els fitxers CSS de blocs a la capçalera"
-
-#: includes/settings-page.php:476
-msgid "If this option is on, all CSS and JS files of blocks will be loaded on demand in footer. This will reduce the amount of heavy assets on the page."
-msgstr "Si aquesta opció està activada, tots els fitxers CSS i JS de blocs es carregaran sota demanda al peu de pàgina. Això reduirà la quantitat d'actius pesats de la pàgina."
-
-#: includes/settings-page.php:473
-msgid "Load CSS and JS of blocks on demand"
-msgstr "Carrega CSS i JS de blocs sota demanda"
-
-#: includes/settings-page.php:459
+#: includes/settings-page.php:586
 msgid "Hides block until the entrance animation starts. Prevents possible occurrence of horizontal scroll during the animation."
 msgstr "Amaga el bloc fins que comenci l'animació d'entrada. Evita la possible aparició del desplaçament horitzontal durant l'animació."
 
-#: includes/settings-page.php:456
+#: includes/settings-page.php:582
 msgid "Enable smooth animation of blocks"
 msgstr "Activa l'animació suau dels blocs"
 
-#: includes/settings-page.php:445
+#: includes/settings-page.php:568
 msgid "Manage Post Templates"
-msgstr "Gestiona les plantilles de correu"
+msgstr "Gestiona les plantilles d'articles"
 
-#: includes/settings-page.php:444
+#: includes/settings-page.php:567
 msgid "Post Templates are used for presenting posts in a certain format and style. You can change how a post looks by choosing a post template in the Custom Post Type and related blocks."
 msgstr "Les plantilles d'articles s'utilitzen per presentar articles en un determinat format i estil. Podeu canviar l'aparença d'un article escollint una plantilla d'articles al Tipus d'article personalitzat i blocs relacionats."
 
-#: includes/settings-page.php:413
+#: includes/settings-page.php:533
 msgid "Deselect All"
 msgstr "Desselecciona-ho tot"
 
-#: includes/settings-page.php:411
+#: includes/settings-page.php:531
 msgid "Select All"
 msgstr "Selecciona-ho tot"
 
 #. translators: %1$s, %2$s is a number of total and disabled blocks
-#: includes/settings-page.php:406
+#: includes/settings-page.php:525
 msgid "Total: %1$s, Disabled: %2$s"
 msgstr "Total: %1$s, Desactivat: %2$s"
 
-#: includes/settings-page.php:350
+#: includes/settings-page.php:469
 msgid "Time until expiration of media data in minutes. Setting to 0 means no expiration."
 msgstr "Temps fins a l'expiració de les dades multimèdia en minuts. Establir a 0 vol dir que no expira."
 
-#: includes/settings-page.php:337
+#: includes/settings-page.php:456
 msgid "Refresh Access Token"
 msgstr "Refresca el testimoni d'autenticació"
 
-#: includes/settings-page.php:331 assets/js/editor.blocks.js:23
+#: includes/settings-page.php:445 assets/blocks/instagram/index.js:1
 msgid "Connect Instagram Account"
 msgstr "Connecta el compte d'Instagram"
 
-#: includes/settings-page.php:266
+#: includes/settings-page.php:374
 msgctxt "pixels"
 msgid "px"
 msgstr "px"
 
-#: includes/settings-page.php:248
+#: includes/settings-page.php:345
 msgid "Disable Getwid Blocks"
 msgstr "Desactiva els blocs Getwid"
 
-#: includes/settings-page.php:242 assets/js/editor.blocks.js:23
+#: includes/settings-page.php:327 assets/blocks/mailchimp/mailchimp/index.js:1
 msgid "Mailchimp API Key"
 msgstr "Clau de l'API de Mailchimp"
 
-#: includes/settings-page.php:236
+#: includes/settings-page.php:309
 msgid "Recaptcha Secret Key"
 msgstr "Clau secreta de Recaptcha"
 
-#: includes/settings-page.php:230
+#: includes/settings-page.php:291
 msgid "Recaptcha Site Key"
 msgstr "Clau del lloc de Recaptcha"
 
-#: includes/settings-page.php:218 assets/js/editor.blocks.js:23
+#: includes/settings-page.php:255 assets/blocks/map/index.js:1
 msgid "Google Maps API Key"
 msgstr "Clau de l'API de Google Maps"
 
-#: includes/settings-page.php:212
+#: includes/settings-page.php:237
 msgid "Instagram Cache Timeout"
 msgstr "Temps d'espera de la memòria cau d'Instagram"
 
-#: includes/settings-page.php:206
+#: includes/settings-page.php:219
 msgid "Instagram Access Token"
 msgstr "Testimoni d'accés d'Instagram"
 
-#: includes/settings-page.php:198
-msgid "Performance Optimization"
-msgstr "Optimització del rendiment"
-
-#: includes/settings-page.php:192 assets/js/editor.blocks.js:23
+#: includes/settings-page.php:200 assets/blocks/banner/index.js:1
 msgid "Animation"
 msgstr "Animació"
 
-#: includes/settings-page.php:186
+#: includes/settings-page.php:182
 msgid "Section Content Width"
 msgstr "Amplada del contingut de la secció"
 
-#: includes/settings-page.php:137
+#: includes/settings-page.php:131
 msgid "Instagram: access denied."
 msgstr "Instagram: accés denegat."
 
-#: includes/settings-page.php:129
+#: includes/settings-page.php:123
 msgid "Instagram: access token updated."
 msgstr "Instagram: s'ha actualitzat el testimoni d'accés."
 
-#: includes/settings-page.php:116
+#: includes/settings-page.php:110
 msgid "Save Changes"
 msgstr "Desa els canvis"
 
-#: includes/settings-page.php:48
+#: includes/settings-page.php:44
 msgctxt "Settings page title(in menu)"
 msgid "Getwid"
 msgstr "Getwid"
 
-#: includes/settings-page.php:47
+#: includes/settings-page.php:43
 msgctxt "Settings page title"
 msgid "Getwid Settings"
 msgstr "Configuració de Getwid"
 
-#: includes/settings-page.php:34
+#: includes/settings-page.php:31
 msgid "Blocks"
 msgstr "Blocs"
 
-#: includes/settings-page.php:30
+#: includes/settings-page.php:27
 msgid "Appearance"
 msgstr "Aparença"
 
-#: includes/settings-page.php:24 assets/js/editor.blocks.js:6
+#: includes/settings-page.php:21 assets/components/index.js:5
 msgid "General"
 msgstr "General"
 
-#: includes/scripts-manager.php:70
+#: includes/scripts-manager.php:327
 msgid "Full Size"
 msgstr "Mida completa"
 
@@ -245,15 +324,15 @@ msgstr "Afegeix una plantilla nova"
 msgid "New Template"
 msgstr "Plantilla nova"
 
-#: includes/post-template-part.php:25 assets/js/editor.blocks.js:23
+#: includes/post-template-part.php:25
 msgid "Getwid Post Templates"
 msgstr "Plantilles d'articles de Getwid"
 
-#: includes/post-template-part.php:24 assets/js/editor.blocks.js:6
+#: includes/post-template-part.php:24 assets/components/index.js:5
 msgid "Post Template"
 msgstr "Plantilla de l'article"
 
-#: includes/post-template-part.php:23 includes/settings-page.php:38
+#: includes/post-template-part.php:23 includes/settings-page.php:35
 msgid "Post Templates"
 msgstr "Plantilles d'articles"
 
@@ -262,270 +341,311 @@ msgstr "Plantilles d'articles"
 msgid "An error occurred while updating Instagram access token: %s"
 msgstr "S'ha produït un error en actualitzar el testimoni d'accés d'Instagram: %s"
 
-#: includes/getwid.php:241 assets/js/editor.blocks.js:6
-#: assets/js/editor.blocks.js:23
-msgid "Settings"
-msgstr "Paràmetres"
-
-#: includes/getwid.php:224
+#: includes/getwid.php:210
 msgid "Write a Review"
 msgstr "Escriviu una ressenya"
 
-#: includes/getwid.php:222
+#: includes/getwid.php:208
 msgid "Support"
 msgstr "Suport"
 
-#: includes/blocks/video-popup.php:43 assets/js/editor.blocks.js:23
+#: includes/blocks/video-popup.php:17 assets/blocks/video-popup/index.js:1
 msgid "Video Popup"
 msgstr "Video emergent"
 
-#: includes/blocks/toggle.php:28 assets/js/editor.blocks.js:23
+#: includes/blocks/toggle.php:21 assets/blocks/toggle/toggle/index.js:3
 msgid "Toggle"
 msgstr "Acordió múltiple"
 
-#: includes/blocks/testimonial.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/testimonial.php:17 assets/blocks/testimonial/index.js:1
 msgid "Testimonial"
 msgstr "Testimoni"
 
-#: includes/blocks/template-parts/post-button.php:35
-#: includes/blocks/template-parts/post-link.php:29
-#: assets/js/editor.blocks.js:23
-msgid "Read More"
-msgstr "Llegeix més"
-
-#: includes/blocks/template-library.php:19 assets/js/editor.blocks.js:23
+#: includes/blocks/template-library.php:17
+#: assets/blocks/template-library/index.js:1
 msgid "Template Library"
 msgstr "Biblioteca de plantilles"
 
-#: includes/blocks/tabs.php:27 assets/js/editor.blocks.js:23
+#: includes/blocks/tabs.php:21 assets/blocks/tabs/tabs/index.js:5
 msgid "Tabs"
 msgstr "Pestanyes"
 
-#: includes/blocks/table.php:22 assets/js/editor.blocks.js:23
+#: includes/blocks/table.php:20 assets/blocks/table/index.js:1
 msgid "Table"
 msgstr "Taula"
 
-#: includes/blocks/table-of-contents.php:31 assets/js/editor.blocks.js:23
+#: includes/blocks/table-of-contents.php:32
+#: assets/blocks/table-of-contents/index.js:1
 msgid "Table of Contents"
 msgstr "Taula de continguts"
 
-#: includes/blocks/section.php:67 assets/js/editor.blocks.js:6
-#: assets/js/editor.blocks.js:23
+#: includes/blocks/section.php:20 assets/blocks/section/index.js:1
+#: assets/blocks/template-library/index.js:1
 msgid "Section"
 msgstr "Secció"
 
-#: includes/blocks/recent-posts.php:94 assets/js/editor.blocks.js:23
+#: includes/getwid.php:227 assets/blocks/accordion/accordion/index.js:1
+#: assets/blocks/advanced-spacer/index.js:1 assets/blocks/anchor/index.js:1
+#: assets/blocks/banner/index.js:1 assets/blocks/button-group/index.js:1
+#: assets/blocks/circle-progress-bar/index.js:1
+#: assets/blocks/contact-form/contact-form/index.js:1
+#: assets/blocks/content-timeline/content-timeline-item/index.js:1
+#: assets/blocks/content-timeline/content-timeline/index.js:1
+#: assets/blocks/counter/index.js:1 assets/blocks/icon/index.js:1
+#: assets/blocks/images-stack/index.js:1 assets/blocks/instagram/index.js:1
+#: assets/blocks/mailchimp/mailchimp/index.js:1 assets/blocks/map/index.js:1
+#: assets/blocks/person/index.js:1 assets/blocks/price-box/index.js:1
+#: assets/blocks/price-list/index.js:1 assets/blocks/progress-bar/index.js:1
+#: assets/blocks/recent-posts/index.js:1 assets/blocks/social-links/index.js:1
+#: assets/blocks/table-of-contents/index.js:1
+#: assets/blocks/tabs/tabs/index.js:1
+#: assets/blocks/template-parts/acf/background-image/index.js:1
+#: assets/blocks/template-parts/acf/image/index.js:1
+#: assets/blocks/template-parts/acf/select/index.js:1
+#: assets/blocks/template-parts/acf/wysiwyg/index.js:1
+#: assets/blocks/template-parts/post-author/index.js:1
+#: assets/blocks/template-parts/post-button/index.js:1
+#: assets/blocks/template-parts/post-categories/index.js:1
+#: assets/blocks/template-parts/post-comments/index.js:1
+#: assets/blocks/template-parts/post-content/index.js:1
+#: assets/blocks/template-parts/post-custom-field/index.js:1
+#: assets/blocks/template-parts/post-date/index.js:1
+#: assets/blocks/template-parts/post-featured-background-image/index.js:1
+#: assets/blocks/template-parts/post-featured-image/index.js:1
+#: assets/blocks/template-parts/post-link/index.js:1
+#: assets/blocks/template-parts/post-meta/index.js:1
+#: assets/blocks/template-parts/post-tags/index.js:1
+#: assets/blocks/template-parts/post-title/index.js:1
+#: assets/blocks/testimonial/index.js:1
+#: assets/blocks/toggle/toggle-item/index.js:1
+#: assets/blocks/toggle/toggle/index.js:1 assets/components/index.js:5
+msgid "Settings"
+msgstr "Paràmetres"
+
+#: includes/blocks/recent-posts.php:20 assets/blocks/recent-posts/index.js:1
 msgid "Recent Posts"
 msgstr "Articles recents"
 
-#: includes/blocks/progress-bar.php:31 assets/js/editor.blocks.js:23
+#: includes/blocks/progress-bar.php:17 assets/blocks/progress-bar/index.js:1
 msgid "Progress Bar"
 msgstr "Barra de progrés"
 
-#: includes/blocks/price-list.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/price-list.php:17 assets/blocks/price-list/index.js:1
 msgid "Price List"
 msgstr "Llista de preus"
 
-#: includes/blocks/price-box.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/price-box.php:17 assets/blocks/price-box/index.js:1
 msgid "Price Box"
 msgstr "Caixa de preus"
 
-#: includes/blocks/post-carousel.php:189 assets/js/editor.blocks.js:23
+#: includes/blocks/post-carousel.php:20 assets/blocks/post-carousel/index.js:1
 msgid "Post Carousel"
 msgstr "Carrusel de pàgines i articles"
 
-#: includes/blocks/person.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/person.php:17 assets/blocks/person/index.js:1
 msgid "Person"
 msgstr "Persona"
 
-#: includes/blocks/mailchimp.php:384
+#: includes/blocks/mailchimp.php:355
 msgid "Thank you for joining our mailing list."
 msgstr "Gràcies per unir-vos a la nostra llista de correu."
 
-#: includes/blocks/mailchimp.php:328
+#: includes/blocks/mailchimp.php:299
 msgid "An invalid Mailchimp list was provided."
 msgstr "S'ha proporcionat una llista de Mailchimp no vàlida."
 
-#: includes/blocks/mailchimp.php:324
+#: includes/blocks/mailchimp.php:295
 msgid "Email is required."
 msgstr "El correu electrònic és obligatori."
 
-#: includes/blocks/mailchimp.php:179
+#: includes/blocks/mailchimp.php:136
 #: includes/templates/mailchimp/field-last-name.php:8
-#: assets/js/editor.blocks.js:23
+#: assets/blocks/mailchimp/mailchimp-field-last-name/index.js:1
 msgid "Last name"
 msgstr "Cognoms"
 
-#: includes/blocks/mailchimp.php:165
+#: includes/blocks/mailchimp.php:123
 #: includes/templates/mailchimp/field-first-name.php:8
-#: assets/js/editor.blocks.js:23
+#: assets/blocks/mailchimp/mailchimp-field-first-name/index.js:1
 msgid "First name"
 msgstr "Nom"
 
-#: includes/blocks/mailchimp.php:142
-msgid "Select at least one MailChimp list."
-msgstr "Seleccioneu almenys una llista de MailChimp."
-
-#: includes/blocks/mailchimp.php:26 assets/js/editor.blocks.js:23
+#: includes/blocks/mailchimp.php:21
+#: assets/blocks/mailchimp/mailchimp/index.js:1
 msgid "Mailchimp"
 msgstr "MailChimp"
 
-#: includes/blocks/instagram.php:147 includes/instagram-token-manager.php:97
+#: includes/blocks/instagram.php:95 includes/instagram-token-manager.php:97
 #: includes/rest-api.php:209 includes/rest-api.php:239
 msgid "Error in json_decode."
 msgstr "S'ha produït un error en el json_decode."
 
-#. translators: %s is a link
-#: includes/blocks/instagram.php:102
+#. translators: %s is a link.
+#: includes/blocks/instagram.php:56
 msgid "Instagram Access Token is not set. <a href=\"%s\">Connect Instagram Account</a>."
 msgstr "El testimoni d'accés d'Instagram no està definit. <a href=\"%s\">Connecta el compte d'Instagram</a>."
 
-#: includes/blocks/instagram.php:52 assets/js/editor.blocks.js:23
+#: includes/blocks/instagram.php:26 assets/blocks/instagram/index.js:1
 msgid "Instagram"
 msgstr "Instagram"
 
-#: includes/blocks/images-stack.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/images-stack.php:17 assets/blocks/images-stack/index.js:1
 msgid "Image Stack Gallery"
 msgstr "Pila d'imatges"
 
-#: includes/blocks/image-hotspot.php:75 assets/js/editor.blocks.js:23
+#: includes/blocks/image-hotspot.php:19 assets/blocks/image-hotspot/index.js:1
 msgid "Image Hotspot"
 msgstr "Imatge amb punts calents"
 
-#: includes/blocks/image-box.php:35 assets/js/editor.blocks.js:23
+#: includes/blocks/image-box.php:17 assets/blocks/image-box/index.js:1
 msgid "Image Box"
 msgstr "Caixa d'imatge"
 
-#: includes/blocks/icon.php:35 assets/js/editor.blocks.js:23
+#: includes/blocks/icon.php:17 assets/blocks/accordion/accordion/index.js:1
+#: assets/blocks/icon-box/index.js:1 assets/blocks/icon/index.js:1
+#: assets/blocks/social-links/index.js:1
+#: assets/blocks/template-parts/post-author/index.js:1
+#: assets/blocks/template-parts/post-categories/index.js:1
+#: assets/blocks/template-parts/post-comments/index.js:1
+#: assets/blocks/template-parts/post-date/index.js:1
+#: assets/blocks/template-parts/post-tags/index.js:1
+#: assets/blocks/toggle/toggle/index.js:1
 msgid "Icon"
 msgstr "Icona"
 
-#: includes/blocks/icon-box.php:34 assets/js/editor.blocks.js:23
+#: includes/blocks/icon-box.php:17 assets/blocks/icon-box/index.js:1
 msgid "Icon Box"
 msgstr "Caixa d'icones"
 
-#: includes/blocks/google-map.php:47 assets/js/editor.blocks.js:23
+#: includes/blocks/google-map.php:32 assets/blocks/map/index.js:1
 msgid "Google Maps"
 msgstr "Google Maps"
 
-#: includes/blocks/custom-post-type.php:287
+#: includes/blocks/custom-post-type.php:121
 msgctxt "Next post"
 msgid ">"
 msgstr ">"
 
-#: includes/blocks/custom-post-type.php:286
+#: includes/blocks/custom-post-type.php:120
 msgctxt "Previous post"
 msgid "<"
 msgstr "<"
 
-#: includes/blocks/custom-post-type.php:264
+#: includes/blocks/custom-post-type.php:98
 msgid "Posts navigation"
 msgstr "Navegació pels articles"
 
-#: includes/blocks/custom-post-type.php:121 assets/js/editor.blocks.js:23
+#: includes/blocks/custom-post-type.php:20
+#: assets/blocks/custom-post-type/index.js:1
 msgid "Custom Post Type"
 msgstr "Tipus d'article personalitzat"
 
-#: includes/blocks/counter.php:44 assets/js/editor.blocks.js:23
+#: includes/blocks/counter.php:17 assets/blocks/counter/index.js:1
 msgid "Counter"
 msgstr "Comptador"
 
-#: includes/blocks/countdown.php:342
+#: includes/blocks/countdown.php:229
 msgid "Invalid date."
 msgstr "Data no vàlida."
 
-#: includes/blocks/countdown.php:163 assets/js/editor.blocks.js:23
+#: includes/blocks/countdown.php:24 assets/blocks/countdown/index.js:1
 msgid "Countdown"
 msgstr "Compte enrere"
 
-#: includes/blocks/content-timeline.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/content-timeline.php:21
+#: assets/blocks/content-timeline/content-timeline/index.js:1
 msgid "Content Timeline"
 msgstr "Línia de temps"
 
-#: includes/blocks/contact-form.php:338
+#: includes/blocks/contact-form.php:285
 msgid "The response is no longer valid: either is too old or has been used previously."
 msgstr "La resposta ja no és vàlida: o és massa antiga o s'ha utilitzat prèviament."
 
-#: includes/blocks/contact-form.php:332
+#: includes/blocks/contact-form.php:282
 msgid "The response parameter is invalid or malformed."
 msgstr "El paràmetre de resposta no és vàlid o està malformat."
 
-#: includes/blocks/contact-form.php:326
+#: includes/blocks/contact-form.php:279
 msgid "The secret parameter is invalid or malformed."
 msgstr "El paràmetre secret no és vàlid o està malformat."
 
-#: includes/blocks/contact-form.php:320
+#: includes/blocks/contact-form.php:276
 msgid "Please check the captcha."
 msgstr "Si us plau, comproveu el captcha."
 
-#: includes/blocks/contact-form.php:314
+#: includes/blocks/contact-form.php:273
 msgid "The secret parameter is missing."
 msgstr "Falta el paràmetre secret."
 
-#: includes/blocks/contact-form.php:308
+#: includes/blocks/contact-form.php:270
 msgid "The request is invalid or malformed."
 msgstr "La sol·licitud no és vàlida o està malformada."
 
-#: includes/blocks/contact-form.php:275
+#: includes/blocks/contact-form.php:236
 msgid "There was an error trying to send your message. Please try again later."
 msgstr "S'ha produït un error en intentar enviar el missatge. Torneu-ho a provar més tard."
 
-#: includes/blocks/contact-form.php:268
+#: includes/blocks/contact-form.php:230
 msgid "Thank you for your message. It has been sent."
 msgstr "Gràcies pel seu missatge. S'ha enviat."
 
-#. translators: %s is a blogname
-#: includes/blocks/contact-form.php:254
+#. translators: %s is a blogname.
+#: includes/blocks/contact-form.php:216
 msgid "This e-mail was sent from a contact form on %s"
 msgstr "Aquest correu electrònic s'ha enviat des d'un formulari de contacte a %s"
 
-#: includes/blocks/contact-form.php:22 includes/blocks/contact-form.php:237
-#: assets/js/editor.blocks.js:23
+#: includes/blocks/contact-form.php:22 includes/blocks/contact-form.php:198
+#: assets/blocks/contact-form/contact-form/index.js:1
 msgid "Contact Form"
 msgstr "Formulari de contacte"
 
-#: includes/blocks/circle-progress-bar.php:31 assets/js/editor.blocks.js:23
+#: includes/blocks/circle-progress-bar.php:17
+#: assets/blocks/circle-progress-bar/index.js:1
 msgid "Circular Progress Bar"
 msgstr "Barra de progrés circular"
 
-#: includes/blocks/button-group.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/button-group.php:17 assets/blocks/button-group/index.js:1
 msgid "Button Group"
 msgstr "Grup de botons"
 
-#: includes/blocks/banner.php:22 assets/js/editor.blocks.js:23
+#: includes/blocks/banner.php:17 assets/blocks/banner/index.js:1
 msgid "Banner"
 msgstr "Bàner"
 
-#: includes/blocks/anchor.php:20 assets/js/editor.blocks.js:23
+#: includes/blocks/anchor.php:17 assets/blocks/anchor/index.js:1
 msgid "Anchor"
 msgstr "Àncora"
 
-#: includes/blocks/advanced-spacer.php:23 assets/js/editor.blocks.js:23
+#: includes/blocks/advanced-spacer.php:17
+#: assets/blocks/advanced-spacer/index.js:1
 msgid "Advanced Spacer"
 msgstr "Espaiador avançat"
 
-#: includes/blocks/advanced-heading.php:22 assets/js/editor.blocks.js:23
+#: includes/blocks/advanced-heading.php:20
+#: assets/blocks/advanced-heading/index.js:1
 msgid "Advanced Heading"
 msgstr "Encapçalament avançat"
 
-#: includes/blocks/accordion.php:28 assets/js/editor.blocks.js:23
+#: includes/blocks/accordion.php:21
+#: assets/blocks/accordion/accordion/index.js:3
 msgid "Accordion"
 msgstr "Acordió"
 
 #. translators: %1$s is a block name, %2$s is a link
-#: includes/blocks/abstract-block.php:75 assets/js/editor.blocks.js:6
+#. translators: %1$s is a block name, %2$s is a link.
+#: includes/blocks/abstract-block.php:79 assets/components/index.js:4
 msgid "%1$s block is disabled in plugin settings. <a href=\"%2$s\">Manage Blocks</a>"
 msgstr "El bloc %1$s està desactivat a la configuració del connector. <a href=\"%2$s\">Gestiona els blocs</a>"
 
-#: includes/blocks-manager.php:62 includes/blocks-manager.php:105
+#: includes/blocks-manager.php:64 includes/blocks-manager.php:107
 msgid "Getwid ACF Blocks"
 msgstr "Blocs Getwid ACF"
 
-#: includes/blocks-manager.php:49 includes/blocks-manager.php:92
+#: includes/blocks-manager.php:51 includes/blocks-manager.php:94
 msgid "Getwid Post Blocks"
 msgstr "Blocs d'articles de Getwid"
 
-#: includes/blocks-manager.php:37 includes/blocks-manager.php:80
+#: includes/blocks-manager.php:39 includes/blocks-manager.php:82
 msgid "Getwid Blocks"
 msgstr "Blocs Getwid"
 
@@ -558,19 +678,20 @@ msgstr "https://motopress.com/products/getwid/"
 msgid "Getwid"
 msgstr "Getwid"
 
-#: includes/blocks/post-slider.php:177 assets/js/editor.blocks.js:23
+#: includes/blocks/post-slider.php:22 assets/blocks/post-slider/index.js:1
 msgid "Post Slider"
 msgstr "Carrusel d'articles"
 
-#: includes/blocks/media-text-slider.php:59 assets/js/editor.blocks.js:23
+#: includes/blocks/media-text-slider.php:26
+#: assets/blocks/media-text-slider/media-text-slider/index.js:1
 msgid "Media & Text Slider"
 msgstr "Carrusel de text i mèdia"
 
-#: includes/blocks/images-slider.php:52 assets/js/editor.blocks.js:23
+#: includes/blocks/images-slider.php:17 assets/blocks/images-slider/index.js:1
 msgid "Image Slider"
 msgstr "Carrusel d'imatges"
 
-#: includes/blocks/social-links.php:27 assets/js/editor.blocks.js:23
+#: includes/blocks/social-links.php:17 assets/blocks/social-links/index.js:1
 msgid "Social Links"
 msgstr "Enllaços socials"
 
